@@ -113,7 +113,7 @@ return {
 							children = {
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod0.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod0.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
@@ -143,7 +143,7 @@ return {
 							children = {
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod0.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod0.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
@@ -201,7 +201,7 @@ return {
 								},
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod1.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod1.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
@@ -225,7 +225,7 @@ return {
 								},
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod1.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod1.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
@@ -265,7 +265,7 @@ return {
 								},
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod2.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod2.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
@@ -289,7 +289,7 @@ return {
 								},
 								{ 
 									materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_y25_lss_dirty.mtl", },
-									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_dirty_lod2.msh",
+									mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/dg_ba_y25_lss_lod2.msh",
 									name = "drehgestell",
 									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 								},
